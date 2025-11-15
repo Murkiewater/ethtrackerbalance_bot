@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "HzOwpFU13o8=",
+  "success": true,
+  "projectFilePath": "D:\\Study\\uni\\mobile\\CryptoTrackerBot\\CryptoTrackerBot.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kekys\\.nuget\\packages\\newtonsoft.json\\12.0.2\\newtonsoft.json.12.0.2.nupkg.sha512",
+    "C:\\Users\\kekys\\.nuget\\packages\\telegram.bot\\18.0.0\\telegram.bot.18.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
